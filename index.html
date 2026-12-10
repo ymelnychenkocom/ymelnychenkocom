@@ -362,7 +362,7 @@ document.getElementById('closeForm').onclick=()=>msg.close();
 document.getElementById('msgForm').onsubmit=async e=>{
   e.preventDefault();const f=e.target,b=f.querySelector('[type=submit]');b.disabled=true;b.textContent='Sending...';
   try{await emailjs.send('service_718fcba','template_qd30aex',{name:f.name.value,message:f.message.value},{publicKey:'XzmxUJd353er8x01z'});alert('Message sent!');f.reset();msg.close()}
-  catch{alert('Failed to send. Try again.')}
+  catch{alert("Sorry, the message couldn't be sent. Please reach me on LinkedIn (linkedin.com/in/yevhen-melnychenko) or Telegram (@ymelnychenko).")}
   finally{b.disabled=false;b.textContent='Send'}
 };
 
