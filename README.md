@@ -1,4 +1,4 @@
-- 👋 Hi, I'm Yevhen, a Product Manager & Product Owner. My focus now is AI products: internal AI platforms, LLM agents and AI-first features for consumer apps
+- 👋 Hi, I'm Yevhen, a Product Manager & Product Owner with almost 5 years building web and mobile products: iGaming platforms, growth experiments, AI products and side projects. Currently AI Product Manager at PawChamp
 - 🌐 Site: https://ymelnychenkocom.github.io/ymelnychenkocom/
 - 🎮 Side project: Goblin Card RPG: Tower Trials, a roguelike deckbuilder I build solo (iOS, Android, coming to Steam): https://playtowertrials.com
 - 🌱 Also building: OctoGames.io
